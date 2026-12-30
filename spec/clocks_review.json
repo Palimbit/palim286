@@ -1,0 +1,1033 @@
+{
+ "_comment": "Checked by reading the page image of 210498-005 (rendered with pdftoppm) on the date given. Keys are PDF pages. \"rows\" replaces the OCR rows of that page; \"fix\" corrects fields of OCR row n (0-based, page order).",
+ "pages": {
+  "223": {
+   "date": "2026-12-02"
+  },
+  "224": {
+   "date": "2026-12-02",
+   "fix": {
+    "0": {
+     "opcode": "D5 0A"
+    }
+   }
+  },
+  "225": {
+   "date": "2026-12-02",
+   "fix": {
+    "0": {
+     "opcode": "D4 0A"
+    }
+   }
+  },
+  "226": {
+   "date": "2026-12-02"
+  },
+  "227": {
+   "date": "2026-12-02"
+  },
+  "228": {
+   "date": "2026-12-02"
+  },
+  "229": {
+   "date": "2026-12-02"
+  },
+  "230": {
+   "date": "2026-12-02",
+   "section": "BOUND-Check Array Index Against Bounds",
+   "rows": [
+    [
+     "62 /r",
+     "BOUND rw,md",
+     "noj=13",
+     "INT 5 if rw not within bounds"
+    ]
+   ]
+  },
+  "231": {
+   "date": "2026-12-02",
+   "note": "Footnote: add one clock for each byte in the next instruction executed."
+  },
+  "235": {
+   "date": "2026-12-02"
+  },
+  "236": {
+   "date": "2026-12-02"
+  },
+  "237": {
+   "date": "2026-12-02"
+  },
+  "238": {
+   "date": "2026-12-02"
+  },
+  "239": {
+   "date": "2026-12-02"
+  },
+  "240": {
+   "date": "2026-12-02"
+  },
+  "241": {
+   "date": "2026-12-02",
+   "fix": {
+    "8": {
+     "opcode": "3B /r"
+    }
+   }
+  },
+  "242": {
+   "date": "2026-12-02",
+   "section": "CMPS/CMPSB/CMPSW-Compare String Operands"
+  },
+  "243": {
+   "date": "2026-12-02"
+  },
+  "244": {
+   "date": "2026-12-02"
+  },
+  "245": {
+   "date": "2026-12-02"
+  },
+  "246": {
+   "date": "2026-12-02"
+  },
+  "247": {
+   "date": "2026-12-02"
+  },
+  "248": {
+   "date": "2026-12-02",
+   "section": "ENTER-Make Stack Frame for Procedure Parameters",
+   "rows": [
+    [
+     "C8 dw 00",
+     "ENTER dw,0",
+     "11"
+    ],
+    [
+     "C8 dw 01",
+     "ENTER dw,1",
+     "15"
+    ],
+    [
+     "C8 dw db",
+     "ENTER dw,db",
+     "12+4db"
+    ]
+   ]
+  },
+  "250": {
+   "date": "2026-12-02"
+  },
+  "251": {
+   "date": "2026-12-02"
+  },
+  "252": {
+   "date": "2026-12-02",
+   "fix": {
+    "2": {
+     "opcode": "6B /r db"
+    },
+    "4": {
+     "opcode": "6B /r db"
+    }
+   }
+  },
+  "253": {
+   "date": "2026-12-02"
+  },
+  "254": {
+   "date": "2026-12-02",
+   "fix": {
+    "2": {
+     "opcode": "40+rw"
+    }
+   }
+  },
+  "255": {
+   "date": "2026-12-02",
+   "fix": {
+    "1": {
+     "opcode": "6D"
+    },
+    "3": {
+     "opcode": "6D"
+    }
+   }
+  },
+  "256": {
+   "date": "2026-12-02",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "rows": [
+    [
+     "CC",
+     "INT 3",
+     "23(2)",
+     "Interrupt 3 (trap to debugger)"
+    ],
+    [
+     "CC",
+     "INT 3",
+     "40",
+     "Interrupt 3, protected mode, same privilege"
+    ],
+    [
+     "CC",
+     "INT 3",
+     "78",
+     "Interrupt 3, protected mode, more privilege"
+    ],
+    [
+     "CC",
+     "INT 3",
+     "167",
+     "Interrupt 3, protected mode, via task gate"
+    ],
+    [
+     "CD db",
+     "INT db",
+     "23(2)",
+     "Interrupt numbered by immediate byte"
+    ],
+    [
+     "CD db",
+     "INT db",
+     "40",
+     "Interrupt, protected mode, same privilege"
+    ],
+    [
+     "CD db",
+     "INT db",
+     "78",
+     "Interrupt, protected mode, more privilege"
+    ],
+    [
+     "CD db",
+     "INT db",
+     "167",
+     "Interrupt, protected mode, via task gate"
+    ],
+    [
+     "CE",
+     "INTO",
+     "24,noj=3(2)",
+     "Interrupt 4 if overflow flag is 1"
+    ]
+   ],
+   "note": "(1) add one clock for each byte of the next instruction executed; (2) real mode."
+  },
+  "259": {
+   "date": "2026-12-02",
+   "note": "Footnote: add one clock for each byte in the next instruction executed."
+  },
+  "262": {
+   "date": "2026-12-02",
+   "note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed."
+  },
+  "264": {
+   "date": "2026-12-02",
+   "section": "JMP-Jump",
+   "rows": [
+    [
+     "EB cb",
+     "JMP cb",
+     "7",
+     "Jump short"
+    ],
+    [
+     "EA cd",
+     "JMP cd",
+     "180",
+     "Jump to task gate"
+    ],
+    [
+     "E9 cw",
+     "JMP cw",
+     "7",
+     "Jump near"
+    ],
+    [
+     "EA cd",
+     "JMP cd",
+     "11,pm=23",
+     "Jump far (4-byte immediate address)"
+    ],
+    [
+     "EA cd",
+     "JMP cd",
+     "38",
+     "Jump to call gate, same privilege"
+    ],
+    [
+     "EA cd",
+     "JMP cd",
+     "175",
+     "Jump via Task State Segment"
+    ],
+    [
+     "FF /4",
+     "JMP ew",
+     "7,mem=11",
+     "Jump near to EA word (absolute offset)"
+    ],
+    [
+     "FF /5",
+     "JMP ed",
+     "15,pm=26",
+     "Jump far (4-byte effective address in memory doubleword)"
+    ],
+    [
+     "FF /5",
+     "JMP ed",
+     "41",
+     "Jump to call gate, same privilege"
+    ],
+    [
+     "FF /5",
+     "JMP ed",
+     "178",
+     "Jump via Task State Segment"
+    ],
+    [
+     "FF /5",
+     "JMP ed",
+     "183",
+     "Jump to task gate"
+    ]
+   ],
+   "note": "Footnote: add one clock for every byte of the next instruction executed."
+  },
+  "267": {
+   "date": "2026-12-02"
+  },
+  "268": {
+   "date": "2026-12-02"
+  },
+  "269": {
+   "date": "2026-12-02"
+  },
+  "271": {
+   "date": "2026-12-02",
+   "fix": {
+    "0": {
+     "opcode": "8D /r"
+    }
+   }
+  },
+  "272": {
+   "date": "2026-12-02"
+  },
+  "273": {
+   "date": "2026-12-02",
+   "section": "LGDT/LIDT-Load Global/Interrupt Descriptor Table Register"
+  },
+  "274": {
+   "date": "2026-12-02"
+  },
+  "275": {
+   "date": "2026-12-02"
+  },
+  "276": {
+   "date": "2026-12-02",
+   "section": "LOCK-Assert BUS LOCK Signal",
+   "rows": [
+    [
+     "F0",
+     "LOCK",
+     "0",
+     "Assert BUSLOCK signal for the next instruction"
+    ]
+   ]
+  },
+  "277": {
+   "date": "2026-12-02"
+  },
+  "278": {
+   "date": "2026-12-02"
+  },
+  "279": {
+   "date": "2026-12-02"
+  },
+  "280": {
+   "date": "2026-12-02"
+  },
+  "281": {
+   "date": "2026-12-02",
+   "fix": {
+    "0": {
+     "opcode": "88 /r"
+    },
+    "1": {
+     "opcode": "89 /r"
+    },
+    "2": {
+     "opcode": "8A /r"
+    },
+    "3": {
+     "opcode": "8B /r"
+    },
+    "4": {
+     "opcode": "8C /0"
+    },
+    "5": {
+     "opcode": "8C /1"
+    },
+    "6": {
+     "opcode": "8C /2"
+    },
+    "7": {
+     "opcode": "8C /3"
+    },
+    "8": {
+     "opcode": "8E /0"
+    },
+    "9": {
+     "opcode": "8E /0"
+    },
+    "10": {
+     "opcode": "8E /2"
+    },
+    "11": {
+     "opcode": "8E /2"
+    },
+    "12": {
+     "opcode": "8E /3"
+    },
+    "13": {
+     "opcode": "8E /3"
+    },
+    "18": {
+     "opcode": "B0+rb db"
+    },
+    "19": {
+     "opcode": "B8+rw dw"
+    }
+   }
+  },
+  "283": {
+   "date": "2026-12-02",
+   "section": "MOVS/MOVSB/MOVSW-Move Data from String to String"
+  },
+  "284": {
+   "date": "2026-12-02"
+  },
+  "285": {
+   "date": "2026-12-02",
+   "section": "NEG-Two's Complement Negation",
+   "rows": [
+    [
+     "F6 /3",
+     "NEG eb",
+     "2,mem=7",
+     "Two's complement negate EA byte"
+    ],
+    [
+     "F7 /3",
+     "NEG ew",
+     "2,mem=7",
+     "Two's complement negate EA word"
+    ]
+   ]
+  },
+  "286": {
+   "date": "2026-12-02"
+  },
+  "287": {
+   "date": "2026-12-02"
+  },
+  "288": {
+   "date": "2026-12-02",
+   "fix": {
+    "3": {
+     "opcode": "0B /r"
+    },
+    "5": {
+     "opcode": "0D dw"
+    }
+   }
+  },
+  "289": {
+   "date": "2026-12-02"
+  },
+  "290": {
+   "date": "2026-12-02"
+  },
+  "291": {
+   "date": "2026-12-02",
+   "fix": {
+    "3": {
+     "opcode": "8F /0"
+    },
+    "4": {
+     "opcode": "58+rw"
+    }
+   }
+  },
+  "293": {
+   "date": "2026-12-02"
+  },
+  "294": {
+   "date": "2026-12-02",
+   "fix": {
+    "0": {
+     "opcode": "9D"
+    }
+   }
+  },
+  "295": {
+   "date": "2026-12-02"
+  },
+  "296": {
+   "date": "2026-12-02"
+  },
+  "297": {
+   "date": "2026-12-02"
+  },
+  "298": {
+   "date": "2026-12-02",
+   "fix": {
+    "0": {
+     "opcode": "D0 /2"
+    },
+    "1": {
+     "opcode": "D2 /2"
+    },
+    "2": {
+     "opcode": "C0 /2 db"
+    },
+    "3": {
+     "opcode": "D1 /2"
+    },
+    "4": {
+     "opcode": "D3 /2"
+    },
+    "5": {
+     "opcode": "C1 /2 db"
+    },
+    "6": {
+     "opcode": "D0 /3"
+    },
+    "7": {
+     "opcode": "D2 /3"
+    },
+    "8": {
+     "opcode": "C0 /3 db"
+    },
+    "9": {
+     "opcode": "D1 /3"
+    },
+    "10": {
+     "opcode": "D3 /3"
+    },
+    "11": {
+     "opcode": "C1 /3 db"
+    },
+    "12": {
+     "opcode": "D0 /0"
+    },
+    "13": {
+     "opcode": "D2 /0"
+    },
+    "14": {
+     "opcode": "C0 /0 db"
+    },
+    "15": {
+     "opcode": "D1 /0"
+    },
+    "16": {
+     "opcode": "D3 /0"
+    },
+    "17": {
+     "opcode": "C1 /0 db"
+    },
+    "18": {
+     "opcode": "D0 /1"
+    },
+    "19": {
+     "opcode": "D2 /1"
+    },
+    "20": {
+     "opcode": "C0 /1 db"
+    },
+    "21": {
+     "opcode": "D1 /1"
+    },
+    "22": {
+     "opcode": "D3 /1"
+    },
+    "23": {
+     "opcode": "C1 /1 db"
+    }
+   },
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made."
+  },
+  "300": {
+   "date": "2026-12-02",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "rows": [
+    [
+     "F3 6C",
+     "REP INS eb,DX",
+     "5+4*CX"
+    ],
+    [
+     "F3 6D",
+     "REP INS ew,DX",
+     "5+4*CX"
+    ],
+    [
+     "F3 6C",
+     "REP INSB",
+     "5+4*CX"
+    ],
+    [
+     "F3 6D",
+     "REP INSW",
+     "5+4*CX"
+    ],
+    [
+     "F3 A4",
+     "REP MOVS mb,mb",
+     "5+4*CX"
+    ],
+    [
+     "F3 A5",
+     "REP MOVS mw,mw",
+     "5+4*CX"
+    ],
+    [
+     "F3 A4",
+     "REP MOVSB",
+     "5+4*CX"
+    ],
+    [
+     "F3 A5",
+     "REP MOVSW",
+     "5+4*CX"
+    ],
+    [
+     "F3 6E",
+     "REP OUTS DX,eb",
+     "5+4*CX"
+    ],
+    [
+     "F3 6F",
+     "REP OUTS DX,ew",
+     "5+4*CX"
+    ],
+    [
+     "F3 6E",
+     "REP OUTSB",
+     "5+4*CX"
+    ],
+    [
+     "F3 6F",
+     "REP OUTSW",
+     "5+4*CX"
+    ],
+    [
+     "F3 AA",
+     "REP STOS mb",
+     "4+3*CX"
+    ],
+    [
+     "F3 AB",
+     "REP STOS mw",
+     "4+3*CX"
+    ],
+    [
+     "F3 AA",
+     "REP STOSB",
+     "4+3*CX"
+    ],
+    [
+     "F3 AB",
+     "REP STOSW",
+     "4+3*CX"
+    ],
+    [
+     "F3 A6",
+     "REPE CMPS mb,mb",
+     "5+9*N"
+    ],
+    [
+     "F3 A7",
+     "REPE CMPS mw,mw",
+     "5+9*N"
+    ],
+    [
+     "F3 A6",
+     "REPE CMPSB",
+     "5+9*N"
+    ],
+    [
+     "F3 A7",
+     "REPE CMPSW",
+     "5+9*N"
+    ],
+    [
+     "F3 AE",
+     "REPE SCAS mb",
+     "5+8*N"
+    ],
+    [
+     "F3 AF",
+     "REPE SCAS mw",
+     "5+8*N"
+    ],
+    [
+     "F3 AE",
+     "REPE SCASB",
+     "5+8*N"
+    ],
+    [
+     "F3 AF",
+     "REPE SCASW",
+     "5+8*N"
+    ],
+    [
+     "F2 A6",
+     "REPNE CMPS mb,mb",
+     "5+9*N"
+    ],
+    [
+     "F2 A7",
+     "REPNE CMPS mw,mw",
+     "5+9*N"
+    ],
+    [
+     "F2 A6",
+     "REPNE CMPSB",
+     "5+9*N"
+    ],
+    [
+     "F2 A7",
+     "REPNE CMPSW",
+     "5+9*N"
+    ],
+    [
+     "F2 AE",
+     "REPNE SCAS mb",
+     "5+8*N"
+    ],
+    [
+     "F2 AF",
+     "REPNE SCAS mw",
+     "5+8*N"
+    ],
+    [
+     "F2 AE",
+     "REPNE SCASB",
+     "5+8*N"
+    ],
+    [
+     "F2 AF",
+     "REPNE SCASW",
+     "5+8*N"
+    ]
+   ],
+   "note": "N denotes the number of iterations actually executed."
+  },
+  "302": {
+   "date": "2026-12-02",
+   "note": "Footnote: add 1 clock for each byte in the next instruction executed."
+  },
+  "304": {
+   "date": "2026-12-02"
+  },
+  "305": {
+   "date": "2026-12-02",
+   "fix": {
+    "0": {
+     "opcode": "D0 /4"
+    },
+    "1": {
+     "opcode": "D2 /4"
+    },
+    "2": {
+     "opcode": "C0 /4 db"
+    },
+    "3": {
+     "opcode": "D1 /4"
+    },
+    "4": {
+     "opcode": "D3 /4"
+    },
+    "5": {
+     "opcode": "C1 /4 db"
+    },
+    "6": {
+     "opcode": "D0 /7"
+    },
+    "7": {
+     "opcode": "D2 /7"
+    },
+    "8": {
+     "opcode": "C0 /7 db"
+    },
+    "9": {
+     "opcode": "D1 /7"
+    },
+    "10": {
+     "opcode": "D3 /7"
+    },
+    "11": {
+     "opcode": "C1 /7 db"
+    },
+    "12": {
+     "opcode": "D0 /5"
+    },
+    "13": {
+     "opcode": "D2 /5"
+    },
+    "14": {
+     "opcode": "C0 /5 db"
+    },
+    "15": {
+     "opcode": "D1 /5"
+    },
+    "16": {
+     "opcode": "D3 /5"
+    },
+    "17": {
+     "opcode": "C1 /5 db"
+    }
+   },
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL)."
+  },
+  "307": {
+   "date": "2026-12-02",
+   "fix": {
+    "3": {
+     "opcode": "1B /r"
+    }
+   }
+  },
+  "308": {
+   "date": "2026-12-02"
+  },
+  "309": {
+   "date": "2026-12-02",
+   "section": "SGDT/SIDT-Store Global/Interrupt Descriptor Table Register"
+  },
+  "310": {
+   "date": "2026-12-02"
+  },
+  "311": {
+   "date": "2026-12-02"
+  },
+  "312": {
+   "date": "2026-12-02",
+   "section": "STC-Set Carry Flag"
+  },
+  "313": {
+   "date": "2026-12-02"
+  },
+  "314": {
+   "date": "2026-12-02"
+  },
+  "315": {
+   "date": "2026-12-02"
+  },
+  "316": {
+   "date": "2026-12-02"
+  },
+  "317": {
+   "date": "2026-12-02",
+   "fix": {
+    "5": {
+     "opcode": "2D dw"
+    }
+   }
+  },
+  "318": {
+   "date": "2026-12-02"
+  },
+  "319": {
+   "date": "2026-12-02"
+  },
+  "321": {
+   "date": "2026-12-02"
+  },
+  "322": {
+   "date": "2026-12-02"
+  },
+  "323": {
+   "date": "2026-12-02",
+   "fix": {
+    "0": {
+     "opcode": "D7"
+    },
+    "1": {
+     "opcode": "D7"
+    }
+   }
+  },
+  "324": {
+   "date": "2026-12-02"
+  }
+ },
+ "captures": [
+  {
+   "pdf_page": 298,
+   "opcode": "D0 /2",
+   "instruction": "RCL eb,1",
+   "form": "reg",
+   "table": "2 (+1 per rotate, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 298,
+   "opcode": "D1 /2",
+   "instruction": "RCL ew,1",
+   "form": "reg",
+   "table": "2 (+1 per rotate, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 298,
+   "opcode": "D0 /3",
+   "instruction": "RCR eb,1",
+   "form": "reg",
+   "table": "2 (+1 per rotate, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 298,
+   "opcode": "D1 /3",
+   "instruction": "RCR ew,1",
+   "form": "reg",
+   "table": "2 (+1 per rotate, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 298,
+   "opcode": "D0 /0",
+   "instruction": "ROL eb,1",
+   "form": "reg",
+   "table": "2 (+1 per rotate, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 298,
+   "opcode": "D1 /0",
+   "instruction": "ROL ew,1",
+   "form": "reg",
+   "table": "2 (+1 per rotate, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 298,
+   "opcode": "D0 /1",
+   "instruction": "ROR eb,1",
+   "form": "reg",
+   "table": "2 (+1 per rotate, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 298,
+   "opcode": "D1 /1",
+   "instruction": "ROR ew,1",
+   "form": "reg",
+   "table": "2 (+1 per rotate, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 305,
+   "opcode": "D0 /4",
+   "instruction": "SAL eb,1",
+   "form": "reg",
+   "table": "2 (+1 per shift, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 305,
+   "opcode": "D1 /4",
+   "instruction": "SAL ew,1",
+   "form": "reg",
+   "table": "2 (+1 per shift, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 305,
+   "opcode": "D0 /7",
+   "instruction": "SAR eb,1",
+   "form": "reg",
+   "table": "2 (+1 per shift, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 305,
+   "opcode": "D1 /7",
+   "instruction": "SAR ew,1",
+   "form": "reg",
+   "table": "2 (+1 per shift, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 305,
+   "opcode": "D0 /5",
+   "instruction": "SHR eb,1",
+   "form": "reg",
+   "table": "2 (+1 per shift, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 305,
+   "opcode": "D1 /5",
+   "instruction": "SHR ew,1",
+   "form": "reg",
+   "table": "2 (+1 per shift, footnote)",
+   "measured": 2,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): the register forms take 2 clocks for a shift or rotate by 1; with 3 clocks the traces of forms D0.0, D0.4, D0.7, D1.0, D1.5 drop from 19-20/20 to 15-17/20. The footnote count applies to the CL and db forms."
+  },
+  {
+   "pdf_page": 241,
+   "opcode": "38 /r",
+   "instruction": "CMP eb,rb",
+   "form": "mem",
+   "table": "7",
+   "measured": 6,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): with 6 clocks forms 38 and 39 match 18/20 and 17/20 traces; with the table count 7 they match 3/20 and 4/20."
+  },
+  {
+   "pdf_page": 241,
+   "opcode": "39 /r",
+   "instruction": "CMP ew,rw",
+   "form": "mem",
+   "table": "7",
+   "measured": 6,
+   "status": "captures differ",
+   "evidence": "SST v1_real_mode (20 tests per form): with 6 clocks forms 38 and 39 match 18/20 and 17/20 traces; with the table count 7 they match 3/20 and 4/20."
+  }
+ ],
+ "_comment_captures": "\"captures\" lists rows where the processor measured on the SST captures differs from the table; tools/sim/cpi.py accepts the recorded \"measured\" count for that row and form."
+}

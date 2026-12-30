@@ -1,0 +1,6309 @@
+{
+ "schema": "palim286-spec-clocks-v1",
+ "source": {
+  "document": "Intel 80286 and 80287 Programmer's Reference Manual",
+  "order_number": "210498-005",
+  "year": 1987,
+  "part": "Appendix B, \"The 80286 Instruction Set\", Clocks column",
+  "notes_page": {
+   "pdf_page": 214,
+   "printed_page": "B-6"
+  }
+ },
+ "rows": [
+  {
+   "pdf_page": 223,
+   "printed_page": "B-15",
+   "section": "AAA - ASCII Adjust AL After Addition",
+   "opcode": "37",
+   "instruction": "AAA",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "ASCII adjust AL after addition",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 224,
+   "printed_page": "B-16",
+   "section": "AAD- ASCII Adjust AX 'Before'Division",
+   "opcode": "D5 0A",
+   "instruction": "AAD",
+   "clocks_raw": "14",
+   "clocks": {
+    "base": "14"
+   },
+   "case": "ASCII adjust AX before division",
+   "review": [
+    "image-fix:opcode:05 0A->D5 0A"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 225,
+   "printed_page": "B-17",
+   "section": "AAM -          ASCII Adjust AX After Multiply",
+   "opcode": "D4 0A",
+   "instruction": "AAM",
+   "clocks_raw": "16",
+   "clocks": {
+    "base": "16"
+   },
+   "case": "ASCII adjust AX after multiply",
+   "review": [
+    "image-fix:opcode:04 0A->D4 0A"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 226,
+   "printed_page": "B-18",
+   "section": "AAS-ASCII Adjust AL After Subtraction",
+   "opcode": "3F",
+   "instruction": "AAS",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "ASCII adjust AL after subtraction",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "10 /r",
+   "instruction": "ADC eb,rb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Add with carry byte register into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "11 /r",
+   "instruction": "ADC ew,rw",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Add with carry word register into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "12 /r",
+   "instruction": "ADC rb,eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Add with carry EA byte into byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "13 /r",
+   "instruction": "ADC rw,ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Add with carry EA word into word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "14 db",
+   "instruction": "ADC AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Add with carry immediate byte into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "15 dw",
+   "instruction": "ADC AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Add with carry immediate word into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "80 /2 db",
+   "instruction": "ADC eb,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Add with carry immediate byte into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "81 /2 dw",
+   "instruction": "ADC ew,dw",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Add with carry immediate word into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "83 /2 db",
+   "instruction": "ADC ew,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Add with carry immediate byte into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "00 /r",
+   "instruction": "ADD eb,rb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Add byte register into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "01 /r",
+   "instruction": "ADD ew,rw",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Add word register into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "02 /r",
+   "instruction": "ADD rb,eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Add EA byte into byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "03 /r",
+   "instruction": "ADD rw,ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Add EA word into word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "04 db",
+   "instruction": "ADD AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Add immediate byte into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "05 dw",
+   "instruction": "ADD AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Add immediate word into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "80 /0 db",
+   "instruction": "ADD eb,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Add immediate byte into EA byte.",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "81 /0 dw",
+   "instruction": "ADD ew,dw",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Add immediate word into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 227,
+   "printed_page": "B-19",
+   "section": "ADC/ ADD-Integer Addition",
+   "opcode": "83 /0 db",
+   "instruction": "ADD ew,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Add immediate byte into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 228,
+   "printed_page": "B-20",
+   "section": "AND-Logical AND",
+   "opcode": "20 /r",
+   "instruction": "AND eb,rb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Logical-AND byte register into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 228,
+   "printed_page": "B-20",
+   "section": "AND-Logical AND",
+   "opcode": "21 /r",
+   "instruction": "AND ew,rw",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Logical-AND word register into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 228,
+   "printed_page": "B-20",
+   "section": "AND-Logical AND",
+   "opcode": "22 /r",
+   "instruction": "AND rb,eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Logical-AND EA byte into byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 228,
+   "printed_page": "B-20",
+   "section": "AND-Logical AND",
+   "opcode": "23 /r",
+   "instruction": "AND rw,ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Logical-AND EA word into word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 228,
+   "printed_page": "B-20",
+   "section": "AND-Logical AND",
+   "opcode": "24 db",
+   "instruction": "AND AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Logical-AND immediate byte into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 228,
+   "printed_page": "B-20",
+   "section": "AND-Logical AND",
+   "opcode": "25 dw",
+   "instruction": "AND AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Logical-AND immediate word into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 228,
+   "printed_page": "B-20",
+   "section": "AND-Logical AND",
+   "opcode": "80 /4 db",
+   "instruction": "AND eb,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Logical-AND immediate byte into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 228,
+   "printed_page": "B-20",
+   "section": "AND-Logical AND",
+   "opcode": "81 /4 dw",
+   "instruction": "AND ew,dw",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Logical-AND immediate word into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 229,
+   "printed_page": "B-21",
+   "section": "ARPL -           Adjust RPL Field of Selector",
+   "opcode": "63 /r",
+   "instruction": "ARPL ew,rw",
+   "clocks_raw": "10,mem=11",
+   "clocks": {
+    "base": "10",
+    "mem": "11"
+   },
+   "case": "Adjust RPL of EA word not less than RPL of rw",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 230,
+   "printed_page": "B-22",
+   "section": "BOUND-Check Array Index Against Bounds",
+   "opcode": "62 /r",
+   "instruction": "BOUND rw,md",
+   "clocks_raw": "noj=13",
+   "clocks": {
+    "noj": "13"
+   },
+   "case": "INT 5 if rw not within bounds",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "E8 cw",
+   "instruction": "CALL cw",
+   "clocks_raw": "7",
+   "clocks": {
+    "base": "7"
+   },
+   "case": "Call near, offset relative to next instruction",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "FF /2",
+   "instruction": "CALL ew",
+   "clocks_raw": "7,mem=11",
+   "clocks": {
+    "base": "7",
+    "mem": "11"
+   },
+   "case": "Call near, offset absolute at EA word",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "9A cd",
+   "instruction": "CALL cd",
+   "clocks_raw": "13,pm=26",
+   "clocks": {
+    "base": "13",
+    "pm": "26"
+   },
+   "case": "Call inter-segment, immediate 4-byte address",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "9A cd",
+   "instruction": "CALL cd",
+   "clocks_raw": "41",
+   "clocks": {
+    "base": "41"
+   },
+   "case": "Call gate, same privilege",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "9A cd",
+   "instruction": "CALL cd",
+   "clocks_raw": "82",
+   "clocks": {
+    "base": "82"
+   },
+   "case": "Call gate, more privilege, no parameters",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "9A cd",
+   "instruction": "CALL cd",
+   "clocks_raw": "86+4X",
+   "clocks": {
+    "base": "86+4X"
+   },
+   "case": "Call gate, more privilege, X parameters",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "9A cd",
+   "instruction": "CALL cd",
+   "clocks_raw": "177",
+   "clocks": {
+    "base": "177"
+   },
+   "case": "Call via Task State Segment",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "9A cd",
+   "instruction": "CALL cd",
+   "clocks_raw": "182",
+   "clocks": {
+    "base": "182"
+   },
+   "case": "Call via task gate",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "FF /3",
+   "instruction": "CALL ed",
+   "clocks_raw": "16,mem=29",
+   "clocks": {
+    "base": "16",
+    "mem": "29"
+   },
+   "case": "Call inter-segment, address at EA doubleword",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "FF /3",
+   "instruction": "CALL ed",
+   "clocks_raw": "44",
+   "clocks": {
+    "base": "44"
+   },
+   "case": "Call gate, same privilege",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "FF /3",
+   "instruction": "CALL ed",
+   "clocks_raw": "83",
+   "clocks": {
+    "base": "83"
+   },
+   "case": "Call gate, more privilege, no parameters",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "FF /3",
+   "instruction": "CALL ed",
+   "clocks_raw": "90+4X",
+   "clocks": {
+    "base": "90+4X"
+   },
+   "case": "Call gate, more privilege, X parameters",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "FF /3",
+   "instruction": "CALL ed",
+   "clocks_raw": "180",
+   "clocks": {
+    "base": "180"
+   },
+   "case": "Call via Task State Segment",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 231,
+   "printed_page": "B-23",
+   "section": "CALL-Call Procedure",
+   "opcode": "FF /3",
+   "instruction": "CALL ed",
+   "clocks_raw": "185",
+   "clocks": {
+    "base": "185"
+   },
+   "case": "Call via task gate",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 235,
+   "printed_page": "B-27",
+   "section": "CBW-Convert Byte into Word",
+   "opcode": "98",
+   "instruction": "CBW",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Convert byte into word (AH = top bit of AL)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 236,
+   "printed_page": "B-28",
+   "section": "CLC-Clear Carry Flag",
+   "opcode": "F8",
+   "instruction": "CLC",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Clear carry flag",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 237,
+   "printed_page": "B-29",
+   "section": "CLD-Clear Direction Flag",
+   "opcode": "FC",
+   "instruction": "CLD",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Clear direction flag, 51 and 01 will increment",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 238,
+   "printed_page": "B-30",
+   "section": "ell-Clear Interrupt Flag",
+   "opcode": "FA",
+   "instruction": "CLI",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Clear interrupt flag; interrupts disabled",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 239,
+   "printed_page": "B-31",
+   "section": "CLTS-Clear Task Switched Flag",
+   "opcode": "0F 06",
+   "instruction": "CLTS",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Clear task switched flag",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 240,
+   "printed_page": "B-32",
+   "section": "CMC-Complement Carry Flag",
+   "opcode": "F5",
+   "instruction": "CMC",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Complement carry flag",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "3C db",
+   "instruction": "CMP AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Compare immediate byte from AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "3D dw",
+   "instruction": "CMP AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Compare immediate word from AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "80 /7 db",
+   "instruction": "CMP eb,db",
+   "clocks_raw": "3,mem=6",
+   "clocks": {
+    "base": "3",
+    "mem": "6"
+   },
+   "case": "Compare immediate byte from EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "38 /r",
+   "instruction": "CMP eb,rb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Compare byte register from EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "83 /7 db",
+   "instruction": "CMP ew,db",
+   "clocks_raw": "3,mem=6",
+   "clocks": {
+    "base": "3",
+    "mem": "6"
+   },
+   "case": "Compare immediate byte from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "81 /7 dw",
+   "instruction": "CMP ew,dw",
+   "clocks_raw": "3,mem=6",
+   "clocks": {
+    "base": "3",
+    "mem": "6"
+   },
+   "case": "Compare immediate word from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "39 /r",
+   "instruction": "CMP ew,rw",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Compare word register from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "3A /r",
+   "instruction": "CMP rb,eb",
+   "clocks_raw": "2,mem=6",
+   "clocks": {
+    "base": "2",
+    "mem": "6"
+   },
+   "case": "Compare EA byte from byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 241,
+   "printed_page": "B-33",
+   "section": "CMP-Compare Two Operands",
+   "opcode": "3B /r",
+   "instruction": "CMP rw,ew",
+   "clocks_raw": "2,mem=6",
+   "clocks": {
+    "base": "2",
+    "mem": "6"
+   },
+   "case": "Compare EA word from word register",
+   "review": [
+    "image-fix:opcode:38 /r->3B /r"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 242,
+   "printed_page": "B-34",
+   "section": "CMPS/CMPSB/CMPSW-Compare String Operands",
+   "opcode": "A6",
+   "instruction": "CMPS mb,mb",
+   "clocks_raw": ".8",
+   "clocks": {
+    "base": "8"
+   },
+   "case": "Compare bytes ES:[OI] from [SI]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 242,
+   "printed_page": "B-34",
+   "section": "CMPS/CMPSB/CMPSW-Compare String Operands",
+   "opcode": "A6",
+   "instruction": "CMPSB",
+   "clocks_raw": "8",
+   "clocks": {
+    "base": "8"
+   },
+   "case": "Compare bytes ES:[OI] from 05:[SI]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 242,
+   "printed_page": "B-34",
+   "section": "CMPS/CMPSB/CMPSW-Compare String Operands",
+   "opcode": "A7",
+   "instruction": "CMPSW",
+   "clocks_raw": "8",
+   "clocks": {
+    "base": "8"
+   },
+   "case": "Compare words E5:[0I] from OS:[5I]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 243,
+   "printed_page": "B-35",
+   "section": "CWD-Convert Word to Doubleword",
+   "opcode": "99",
+   "instruction": "CWD",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Convert word to doubleword (OX:AX = AX)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 244,
+   "printed_page": "B-36",
+   "section": "DAA-Decimal Adjust AL After Addition",
+   "opcode": "27",
+   "instruction": "DAA",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Decimal adjust AL after addition",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 245,
+   "printed_page": "B-37",
+   "section": "DAS-Decimal Adjust AL After Subtraction",
+   "opcode": "2F",
+   "instruction": "DAS",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Decimal adjust AL after subtraction",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 246,
+   "printed_page": "B-38",
+   "section": "DEC-Decrement by 1",
+   "opcode": "FE /1",
+   "instruction": "DEC eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Decrement EA byte by 1",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 246,
+   "printed_page": "B-38",
+   "section": "DEC-Decrement by 1",
+   "opcode": "FF /1",
+   "instruction": "DEC ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Decrement EA word by 1",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 246,
+   "printed_page": "B-38",
+   "section": "DEC-Decrement by 1",
+   "opcode": "48+rw",
+   "instruction": "DEC rw",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Decrement word register by 1",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 247,
+   "printed_page": "B-39",
+   "section": "DIV -Unsigned Divide",
+   "opcode": "F6 /6",
+   "instruction": "DIV eb",
+   "clocks_raw": "14,mem=17",
+   "clocks": {
+    "base": "14",
+    "mem": "17"
+   },
+   "case": "Unsigned divide AX by EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 247,
+   "printed_page": "B-39",
+   "section": "DIV -Unsigned Divide",
+   "opcode": "F7 /6",
+   "instruction": "DIV ew",
+   "clocks_raw": "22,mem=25",
+   "clocks": {
+    "base": "22",
+    "mem": "25"
+   },
+   "case": "Unsigned divide DX:AX by EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 248,
+   "printed_page": "B-40",
+   "section": "ENTER-Make Stack Frame for Procedure Parameters",
+   "opcode": "C8 dw 00",
+   "instruction": "ENTER dw,0",
+   "clocks_raw": "11",
+   "clocks": {
+    "base": "11"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 248,
+   "printed_page": "B-40",
+   "section": "ENTER-Make Stack Frame for Procedure Parameters",
+   "opcode": "C8 dw 01",
+   "instruction": "ENTER dw,1",
+   "clocks_raw": "15",
+   "clocks": {
+    "base": "15"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 248,
+   "printed_page": "B-40",
+   "section": "ENTER-Make Stack Frame for Procedure Parameters",
+   "opcode": "C8 dw db",
+   "instruction": "ENTER dw,db",
+   "clocks_raw": "12+4db",
+   "clocks": {
+    "base": "12+4db"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 250,
+   "printed_page": "B-42",
+   "section": "HLT-Halt",
+   "opcode": "F4",
+   "instruction": "HLT",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Halt",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 251,
+   "printed_page": "B-43",
+   "section": "IDIV-Signed Divide",
+   "opcode": "F6 /7",
+   "instruction": "IDIV eb",
+   "clocks_raw": "17,mem=20",
+   "clocks": {
+    "base": "17",
+    "mem": "20"
+   },
+   "case": "Signed divide AX by EA byte (AL=Quo, AH=Rem)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 251,
+   "printed_page": "B-43",
+   "section": "IDIV-Signed Divide",
+   "opcode": "F7 /7",
+   "instruction": "IDIV ew",
+   "clocks_raw": "25,mem=28",
+   "clocks": {
+    "base": "25",
+    "mem": "28"
+   },
+   "case": "Signed divide DX:AX by EA word (AX = Quo, DX=Rem)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 252,
+   "printed_page": "B-44",
+   "section": "IMUL-Signed Multiply",
+   "opcode": "F6 /5",
+   "instruction": "IMUL eb",
+   "clocks_raw": "13,mem=16",
+   "clocks": {
+    "base": "13",
+    "mem": "16"
+   },
+   "case": "Signed multiply (AX = AL X EA byte)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 252,
+   "printed_page": "B-44",
+   "section": "IMUL-Signed Multiply",
+   "opcode": "F7 /5",
+   "instruction": "IMUL ew",
+   "clocks_raw": "21,mem=24",
+   "clocks": {
+    "base": "21",
+    "mem": "24"
+   },
+   "case": "Signed multiply (DXAX = AX X EA word)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 252,
+   "printed_page": "B-44",
+   "section": "IMUL-Signed Multiply",
+   "opcode": "6B /r db",
+   "instruction": "IMUL rw,db",
+   "clocks_raw": "21,mem=24",
+   "clocks": {
+    "base": "21",
+    "mem": "24"
+   },
+   "case": "Signed multiply imm. byte into word reg.",
+   "review": [
+    "image-fix:opcode:68 /r db->6B /r db"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 252,
+   "printed_page": "B-44",
+   "section": "IMUL-Signed Multiply",
+   "opcode": "69 /r dw",
+   "instruction": "IMUL rw,ew,dw",
+   "clocks_raw": "2t,mem=24",
+   "clocks": {
+    "base": "21",
+    "mem": "24"
+   },
+   "case": "Signed multiply (rw = EA word X imm. word)",
+   "review": [
+    "ocr-normalised:2t,mem=24->21,mem=24"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 252,
+   "printed_page": "B-44",
+   "section": "IMUL-Signed Multiply",
+   "opcode": "6B /r db",
+   "instruction": "IMUL rw,ew,db",
+   "clocks_raw": "21,mem=24",
+   "clocks": {
+    "base": "21",
+    "mem": "24"
+   },
+   "case": "Signed multiply (rw = EA word X imm. byte)",
+   "review": [
+    "image-fix:opcode:68 /r db->6B /r db"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 253,
+   "printed_page": "B-45",
+   "section": "IN-Input from Port",
+   "opcode": "E4 db",
+   "instruction": "IN AL,db",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Input byte from immediate port into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 253,
+   "printed_page": "B-45",
+   "section": "IN-Input from Port",
+   "opcode": "EC",
+   "instruction": "IN AL,DX",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Input byte from port DX into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 253,
+   "printed_page": "B-45",
+   "section": "IN-Input from Port",
+   "opcode": "E5 db",
+   "instruction": "IN AX,db",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Input word from immediate port into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 253,
+   "printed_page": "B-45",
+   "section": "IN-Input from Port",
+   "opcode": "ED",
+   "instruction": "IN AX,DX",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Input word from port DX into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 254,
+   "printed_page": "B-46",
+   "section": "INC-Increment by 1",
+   "opcode": "FE /0",
+   "instruction": "INC eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Increment EA byte by 1",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 254,
+   "printed_page": "B-46",
+   "section": "INC-Increment by 1",
+   "opcode": "FF /0",
+   "instruction": "INC ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Increment EA word by 1",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 254,
+   "printed_page": "B-46",
+   "section": "INC-Increment by 1",
+   "opcode": "40+rw",
+   "instruction": "INC rw",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Increment word register by 1",
+   "review": [
+    "image-fix:opcode:40+rw.->40+rw"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 255,
+   "printed_page": "B-47",
+   "section": "INS/INSB/INSW-Input from Port to String",
+   "opcode": "6C",
+   "instruction": "INS eb,DX",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Input byte from port OX into ES:[OI]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 255,
+   "printed_page": "B-47",
+   "section": "INS/INSB/INSW-Input from Port to String",
+   "opcode": "6D",
+   "instruction": "INS ew,DX",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Input word from port OX into ES:[OI]",
+   "review": [
+    "image-fix:opcode:60->6D"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 255,
+   "printed_page": "B-47",
+   "section": "INS/INSB/INSW-Input from Port to String",
+   "opcode": "6C",
+   "instruction": "INSB",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Input byte from port OX into ES:[OI]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 255,
+   "printed_page": "B-47",
+   "section": "INS/INSB/INSW-Input from Port to String",
+   "opcode": "6D",
+   "instruction": "INSW",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Input word from port OX into ES:[OI]",
+   "review": [
+    "image-fix:opcode:60->6D"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CC",
+   "instruction": "INT 3",
+   "clocks_raw": "23(2)",
+   "clocks": {
+    "base": "23(2)"
+   },
+   "case": "Interrupt 3 (trap to debugger)",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CC",
+   "instruction": "INT 3",
+   "clocks_raw": "40",
+   "clocks": {
+    "base": "40"
+   },
+   "case": "Interrupt 3, protected mode, same privilege",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CC",
+   "instruction": "INT 3",
+   "clocks_raw": "78",
+   "clocks": {
+    "base": "78"
+   },
+   "case": "Interrupt 3, protected mode, more privilege",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CC",
+   "instruction": "INT 3",
+   "clocks_raw": "167",
+   "clocks": {
+    "base": "167"
+   },
+   "case": "Interrupt 3, protected mode, via task gate",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CD db",
+   "instruction": "INT db",
+   "clocks_raw": "23(2)",
+   "clocks": {
+    "base": "23(2)"
+   },
+   "case": "Interrupt numbered by immediate byte",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CD db",
+   "instruction": "INT db",
+   "clocks_raw": "40",
+   "clocks": {
+    "base": "40"
+   },
+   "case": "Interrupt, protected mode, same privilege",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CD db",
+   "instruction": "INT db",
+   "clocks_raw": "78",
+   "clocks": {
+    "base": "78"
+   },
+   "case": "Interrupt, protected mode, more privilege",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CD db",
+   "instruction": "INT db",
+   "clocks_raw": "167",
+   "clocks": {
+    "base": "167"
+   },
+   "case": "Interrupt, protected mode, via task gate",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 256,
+   "printed_page": "B-48",
+   "section": "INT/INTO-Call to Interrupt Procedure",
+   "opcode": "CE",
+   "instruction": "INTO",
+   "clocks_raw": "24,noj=3(2)",
+   "clocks": {
+    "base": "24",
+    "noj": "3(2)"
+   },
+   "case": "Interrupt 4 if overflow flag is 1",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "(1) add one clock for each byte of the next instruction executed; (2) real mode.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 259,
+   "printed_page": "B-51",
+   "section": "IRET -Interrupt Return",
+   "opcode": "CF",
+   "instruction": "IRET",
+   "clocks_raw": "17,pm=31",
+   "clocks": {
+    "base": "17",
+    "pm": "31"
+   },
+   "case": "Interrupt return (far return and pop flags)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 259,
+   "printed_page": "B-51",
+   "section": "IRET -Interrupt Return",
+   "opcode": "CF",
+   "instruction": "IRET",
+   "clocks_raw": "55",
+   "clocks": {
+    "base": "55"
+   },
+   "case": "Interrupt return, lesser privilege",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 259,
+   "printed_page": "B-51",
+   "section": "IRET -Interrupt Return",
+   "opcode": "CF",
+   "instruction": "IRET",
+   "clocks_raw": "169",
+   "clocks": {
+    "base": "169"
+   },
+   "case": "Interrupt return, different task (NT = 1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add one clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "77 cb",
+   "instruction": "JA cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if above (CF=O and ZF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "73 cb",
+   "instruction": "JAE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if above or equal (CF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "72 cb",
+   "instruction": "JB cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if below (CF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "76 cb",
+   "instruction": "JBE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if below or equal (CF = 1 or ZF = 1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "72 cb",
+   "instruction": "JC cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if carry (CF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "E3 cb",
+   "instruction": "JCXZ cb",
+   "clocks_raw": "8,noj=4",
+   "clocks": {
+    "base": "8",
+    "noj": "4"
+   },
+   "case": "Jump short if CX register is zero",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "74 cb",
+   "instruction": "JE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if equal (ZF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7F cb",
+   "instruction": "JG cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if greater (ZF=O and SF=OF)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7D cb",
+   "instruction": "JGE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if greater or equal (SF=OF)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7C cb",
+   "instruction": "JL cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if less (SF/=OF)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7E cb",
+   "instruction": "JLE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if less or equal (ZF=1 or SF/=OF)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "76 cb",
+   "instruction": "JNA cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not above (CF=1 or ZF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "72 cb",
+   "instruction": "JNAE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short If not above/equal (CF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "73 cb",
+   "instruction": "JNB cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not below (CF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "77 cb",
+   "instruction": "JNBE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not below/equal (CF=O and ZF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "73 cb",
+   "instruction": "JNC cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not carry (CF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "75 cb",
+   "instruction": "JNE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not equal (ZF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7E cb",
+   "instruction": "JNG cb",
+   "clocks_raw": "7,not=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not greater (ZF=1 or SF/=OF)",
+   "review": [
+    "ocr-normalised:7,not=3->7,noj=3"
+   ],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7C cb",
+   "instruction": "JNGE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not greater/equal (SF/=OF)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7D cb",
+   "instruction": "JNL cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not less (SF=OF)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7F cb",
+   "instruction": "JNLE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not less/equal (ZF=O and SF=OF)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "71 cb",
+   "instruction": "JNO cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not overflow (OF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7B cb",
+   "instruction": "JNP cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not parity (PF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "79 cb",
+   "instruction": "JNS cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not sign (SF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "75 cb",
+   "instruction": "JNZ cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if not zero (ZF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "70 cb",
+   "instruction": "JO cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if overflow (OF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7A cb",
+   "instruction": "JP cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if parity (PF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7A cb",
+   "instruction": "JPE cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if parity even (PF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "7B cb",
+   "instruction": "JPO cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if parity odd (PF=O)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "78 cb",
+   "instruction": "JS cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if sign (SF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 262,
+   "printed_page": "B-54",
+   "section": "Jcond-Jump Short If Condition Met",
+   "opcode": "74 cb",
+   "instruction": "JZ cb",
+   "clocks_raw": "7,noj=3",
+   "clocks": {
+    "base": "7",
+    "noj": "3"
+   },
+   "case": "Jump short if zero (ZF=1)",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: when a jump is taken, add one clock for every byte of the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "EB cb",
+   "instruction": "JMP cb",
+   "clocks_raw": "7",
+   "clocks": {
+    "base": "7"
+   },
+   "case": "Jump short",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "EA cd",
+   "instruction": "JMP cd",
+   "clocks_raw": "180",
+   "clocks": {
+    "base": "180"
+   },
+   "case": "Jump to task gate",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "E9 cw",
+   "instruction": "JMP cw",
+   "clocks_raw": "7",
+   "clocks": {
+    "base": "7"
+   },
+   "case": "Jump near",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "EA cd",
+   "instruction": "JMP cd",
+   "clocks_raw": "11,pm=23",
+   "clocks": {
+    "base": "11",
+    "pm": "23"
+   },
+   "case": "Jump far (4-byte immediate address)",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "EA cd",
+   "instruction": "JMP cd",
+   "clocks_raw": "38",
+   "clocks": {
+    "base": "38"
+   },
+   "case": "Jump to call gate, same privilege",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "EA cd",
+   "instruction": "JMP cd",
+   "clocks_raw": "175",
+   "clocks": {
+    "base": "175"
+   },
+   "case": "Jump via Task State Segment",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "FF /4",
+   "instruction": "JMP ew",
+   "clocks_raw": "7,mem=11",
+   "clocks": {
+    "base": "7",
+    "mem": "11"
+   },
+   "case": "Jump near to EA word (absolute offset)",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "FF /5",
+   "instruction": "JMP ed",
+   "clocks_raw": "15,pm=26",
+   "clocks": {
+    "base": "15",
+    "pm": "26"
+   },
+   "case": "Jump far (4-byte effective address in memory doubleword)",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "FF /5",
+   "instruction": "JMP ed",
+   "clocks_raw": "41",
+   "clocks": {
+    "base": "41"
+   },
+   "case": "Jump to call gate, same privilege",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "FF /5",
+   "instruction": "JMP ed",
+   "clocks_raw": "178",
+   "clocks": {
+    "base": "178"
+   },
+   "case": "Jump via Task State Segment",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 264,
+   "printed_page": "B-56",
+   "section": "JMP-Jump",
+   "opcode": "FF /5",
+   "instruction": "JMP ed",
+   "clocks_raw": "183",
+   "clocks": {
+    "base": "183"
+   },
+   "case": "Jump to task gate",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "Footnote: add one clock for every byte of the next instruction executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 267,
+   "printed_page": "B-59",
+   "section": "LAHF -Load Flags into AH Register",
+   "opcode": "9F",
+   "instruction": "LAHF",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Load: AH = flags SF ZF xx AF xx PF xx CF",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 268,
+   "printed_page": "B-60",
+   "section": "LAR-Load Access Rights Byte",
+   "opcode": "0F 02 /r",
+   "instruction": "LAR rw,ew",
+   "clocks_raw": "14,mem=16",
+   "clocks": {
+    "base": "14",
+    "mem": "16"
+   },
+   "case": "Load: high(rw)= Access Rights byte, selector ew",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 269,
+   "printed_page": "B-61",
+   "section": "LDS/LES-Load Doubleword Pointer",
+   "opcode": "C5 /r",
+   "instruction": "LDS rw,ed",
+   "clocks_raw": "7,pm=21",
+   "clocks": {
+    "base": "7",
+    "pm": "21"
+   },
+   "case": "Load EA doubleword into DS and word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 269,
+   "printed_page": "B-61",
+   "section": "LDS/LES-Load Doubleword Pointer",
+   "opcode": "C4 /r",
+   "instruction": "LES rw,ed",
+   "clocks_raw": "7,pm=21",
+   "clocks": {
+    "base": "7",
+    "pm": "21"
+   },
+   "case": "Load EA doubleword into ES and word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 271,
+   "printed_page": "B-63",
+   "section": "LEA -Load Effective Address Offset",
+   "opcode": "8D /r",
+   "instruction": "LEA rw,m",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Calculate EA offset given by m, place in rw",
+   "review": [
+    "image-fix:opcode:80 /r->8D /r"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 272,
+   "printed_page": "B-64",
+   "section": "LEAVE -            High Level Procedure Exit\u00b7\u00b7",
+   "opcode": "C9",
+   "instruction": "LEAVE",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Set SP to BP, then POP BP",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 273,
+   "printed_page": "B-65",
+   "section": "LGDT/LIDT-Load Global/Interrupt Descriptor Table Register",
+   "opcode": "0F 01 /2",
+   "instruction": "LGDT m",
+   "clocks_raw": "11",
+   "clocks": {
+    "base": "11"
+   },
+   "case": "Load m into Global Descriptor Table reg",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 273,
+   "printed_page": "B-65",
+   "section": "LGDT/LIDT-Load Global/Interrupt Descriptor Table Register",
+   "opcode": "0F 01 /3",
+   "instruction": "LIDT m",
+   "clocks_raw": "12",
+   "clocks": {
+    "base": "12"
+   },
+   "case": "Load m into Interrupt Descriptor Table reg",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 274,
+   "printed_page": "B-66",
+   "section": "LLDT -Load Local Descriptor Table Register",
+   "opcode": "0F 00 /2",
+   "instruction": "LLDT ew",
+   "clocks_raw": "17,mem=19",
+   "clocks": {
+    "base": "17",
+    "mem": "19"
+   },
+   "case": "Load selector ew into Local Descriptor Table register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 275,
+   "printed_page": "B-67",
+   "section": "LMSW-Load Machine Status Word",
+   "opcode": "0F 01 /6",
+   "instruction": "LMSW ew",
+   "clocks_raw": "3,mem=6",
+   "clocks": {
+    "base": "3",
+    "mem": "6"
+   },
+   "case": "Load EA word into Machine Status Word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 276,
+   "printed_page": "B-68",
+   "section": "LOCK-Assert BUS LOCK Signal",
+   "opcode": "F0",
+   "instruction": "LOCK",
+   "clocks_raw": "0",
+   "clocks": {
+    "base": "0"
+   },
+   "case": "Assert BUSLOCK signal for the next instruction",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 277,
+   "printed_page": "B-69",
+   "section": "LODS/LODSB/LODSW-Load String Operand",
+   "opcode": "AC",
+   "instruction": "LODS mb",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Load byte [SI] into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 277,
+   "printed_page": "B-69",
+   "section": "LODS/LODSB/LODSW-Load String Operand",
+   "opcode": "AD",
+   "instruction": "LODS mw",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Load word [SI] into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 277,
+   "printed_page": "B-69",
+   "section": "LODS/LODSB/LODSW-Load String Operand",
+   "opcode": "AC",
+   "instruction": "LODSB",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Load byte DS:[SI] into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 277,
+   "printed_page": "B-69",
+   "section": "LODS/LODSB/LODSW-Load String Operand",
+   "opcode": "AD",
+   "instruction": "LODSW",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Load word DS:[SI] into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 278,
+   "printed_page": "B-70",
+   "section": "LOOP/LOOPcond-Loop Control with CX Counter.",
+   "opcode": "E2 cb",
+   "instruction": "LOOP cb",
+   "clocks_raw": "8,noj=4",
+   "clocks": {
+    "base": "8",
+    "noj": "4"
+   },
+   "case": "DEC CX; jump short if cx #' 0",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 278,
+   "printed_page": "B-70",
+   "section": "LOOP/LOOPcond-Loop Control with CX Counter.",
+   "opcode": "E1 cb",
+   "instruction": "LOOPE cb",
+   "clocks_raw": "8,noj=4",
+   "clocks": {
+    "base": "8",
+    "noj": "4"
+   },
+   "case": "DEC CX; jump short if CX#'O and equal (ZF=1)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 278,
+   "printed_page": "B-70",
+   "section": "LOOP/LOOPcond-Loop Control with CX Counter.",
+   "opcode": "E0 cb",
+   "instruction": "LOOPNE cb",
+   "clocks_raw": "8,noj=4",
+   "clocks": {
+    "base": "8",
+    "noj": "4"
+   },
+   "case": "DEC CX; jump short if cx #' 0 and not equal (ZF=O)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 278,
+   "printed_page": "B-70",
+   "section": "LOOP/LOOPcond-Loop Control with CX Counter.",
+   "opcode": "E0 cb",
+   "instruction": "LOOPNZ cb",
+   "clocks_raw": "8,noj=4",
+   "clocks": {
+    "base": "8",
+    "noj": "4"
+   },
+   "case": "DEC CX; jump short if CX#'O and ZF=O",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 278,
+   "printed_page": "B-70",
+   "section": "LOOP/LOOPcond-Loop Control with CX Counter.",
+   "opcode": "E1 cb",
+   "instruction": "LOOPZ cb",
+   "clocks_raw": "8,noj=4",
+   "clocks": {
+    "base": "8",
+    "noj": "4"
+   },
+   "case": "DEC CX; jump short if CX#'O and zero (ZF=1)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 279,
+   "printed_page": "B-71",
+   "section": "LSL-Load Segment Limit",
+   "opcode": "0F 03 /r",
+   "instruction": "LSL rw,ew",
+   "clocks_raw": "14,mem=16",
+   "clocks": {
+    "base": "14",
+    "mem": "16"
+   },
+   "case": "Load: rw = Segment Limit, selector ew",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 280,
+   "printed_page": "B-72",
+   "section": "LTR-Load Task Register",
+   "opcode": "0F 00 /3",
+   "instruction": "LTR ew",
+   "clocks_raw": "17,mem=19",
+   "clocks": {
+    "base": "17",
+    "mem": "19"
+   },
+   "case": "Load EA word into Task Register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "88 /r",
+   "instruction": "MOV eb,rb",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Move byte register into EA byte",
+   "review": [
+    "image-fix:opcode:BB /r->88 /r"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "89 /r",
+   "instruction": "MOV ew,rw",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Move word register into EA word",
+   "review": [
+    "image-fix:opcode:B9 /r->89 /r"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8A /r",
+   "instruction": "MOV rb,eb",
+   "clocks_raw": "2,mem=5",
+   "clocks": {
+    "base": "2",
+    "mem": "5"
+   },
+   "case": "Move EA byte into byte register",
+   "review": [
+    "image-fix:opcode:BA /r->8A /r"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8B /r",
+   "instruction": "MOV rw,ew",
+   "clocks_raw": "2,mem=5",
+   "clocks": {
+    "base": "2",
+    "mem": "5"
+   },
+   "case": "Move EA word into word register",
+   "review": [
+    "image-fix:opcode:B8 /r->8B /r"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8C /0",
+   "instruction": "MOV ew,ES",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Move ES into EA word",
+   "review": [
+    "image-fix:opcode:BC /0->8C /0"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8C /1",
+   "instruction": "MOV ew,CS",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Move CS into EA word",
+   "review": [
+    "image-fix:opcode:BC /1->8C /1"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8C /2",
+   "instruction": "MOV ew,SS",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Move SS into EA word",
+   "review": [
+    "image-fix:opcode:BC /2->8C /2"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8C /3",
+   "instruction": "MOV ew,DS",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Move OS into EA word",
+   "review": [
+    "image-fix:opcode:BC /3->8C /3"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8E /0",
+   "instruction": "MOV ES,mw",
+   "clocks_raw": "5,pm=19",
+   "clocks": {
+    "base": "5",
+    "pm": "19"
+   },
+   "case": "Move memory word into ES",
+   "review": [
+    "image-fix:opcode:BE /0->8E /0"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8E /0",
+   "instruction": "MOV ES,rw",
+   "clocks_raw": "2,pm=17",
+   "clocks": {
+    "base": "2",
+    "pm": "17"
+   },
+   "case": "Move word register into ES",
+   "review": [
+    "image-fix:opcode:BE /0->8E /0"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8E /2",
+   "instruction": "MOV SS,mw",
+   "clocks_raw": "5,pm=19",
+   "clocks": {
+    "base": "5",
+    "pm": "19"
+   },
+   "case": "Move memory word into SS",
+   "review": [
+    "image-fix:opcode:BE /2->8E /2"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8E /2",
+   "instruction": "MOV SS,rw",
+   "clocks_raw": "2,pm=17",
+   "clocks": {
+    "base": "2",
+    "pm": "17"
+   },
+   "case": "Move word register into SS",
+   "review": [
+    "image-fix:opcode:BE /2->8E /2"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8E /3",
+   "instruction": "MOV DS,mw",
+   "clocks_raw": "5,pm=19",
+   "clocks": {
+    "base": "5",
+    "pm": "19"
+   },
+   "case": "Move memory word into OS",
+   "review": [
+    "image-fix:opcode:BE /3->8E /3"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "8E /3",
+   "instruction": "MOV DS,rw",
+   "clocks_raw": "2,pm=17",
+   "clocks": {
+    "base": "2",
+    "pm": "17"
+   },
+   "case": "Move word register into OS",
+   "review": [
+    "image-fix:opcode:BE /3->8E /3"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "A0 dw",
+   "instruction": "MOV AL,xb",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Move byte variable (offset dw) into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "A1 dw",
+   "instruction": "MOV AX,xw",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Move word variable (offset dw) into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "A2 dw",
+   "instruction": "MOV xb,AL",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Move AL into byte variable (offset dw)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "A3 dw",
+   "instruction": "MOV xw,AX",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Move AX into word register (offset dw)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "B0+rb db",
+   "instruction": "MOV rb,db",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Move immediate byte into byte register",
+   "review": [
+    "image-fix:opcode:80+rb db->B0+rb db"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "B8+rw dw",
+   "instruction": "MOV rw,dw",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Move immediate word into word register",
+   "review": [
+    "image-fix:opcode:8B+rw dw->B8+rw dw"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "C6 /0 db",
+   "instruction": "MOV eb,db",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Move immediate byte into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 281,
+   "printed_page": "B-73",
+   "section": "MOV-Move Data",
+   "opcode": "C7 /0 dw",
+   "instruction": "MOV ew,dw",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Move immediate word into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 283,
+   "printed_page": "B-75",
+   "section": "MOVS/MOVSB/MOVSW-Move Data from String to String",
+   "opcode": "A4",
+   "instruction": "MOVS mb,mb",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Move byte [SI] to ES:[DI]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 283,
+   "printed_page": "B-75",
+   "section": "MOVS/MOVSB/MOVSW-Move Data from String to String",
+   "opcode": "A5",
+   "instruction": "MOVS mw,mw",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Move word [SI] to ES:[DI]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 283,
+   "printed_page": "B-75",
+   "section": "MOVS/MOVSB/MOVSW-Move Data from String to String",
+   "opcode": "A4",
+   "instruction": "MOVSB",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Move byte DS:[SI] to ES:[DI]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 283,
+   "printed_page": "B-75",
+   "section": "MOVS/MOVSB/MOVSW-Move Data from String to String",
+   "opcode": "A5",
+   "instruction": "MOVSW",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Move word DS:[SI] to ES:[DI]",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 284,
+   "printed_page": "B-76",
+   "section": "MUL -          Unsigned Multiplication of ALor AX",
+   "opcode": "F6 /4",
+   "instruction": "MUL eb",
+   "clocks_raw": "13,mem=16",
+   "clocks": {
+    "base": "13",
+    "mem": "16"
+   },
+   "case": "Unsigned multiply (AX = AL X EA byte)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 284,
+   "printed_page": "B-76",
+   "section": "MUL -          Unsigned Multiplication of ALor AX",
+   "opcode": "F7 /4",
+   "instruction": "MUL ew",
+   "clocks_raw": "21,mem=24",
+   "clocks": {
+    "base": "21",
+    "mem": "24"
+   },
+   "case": "Unsigned multiply (DXAX = AX X EA word)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 285,
+   "printed_page": "B-77",
+   "section": "NEG-Two's Complement Negation",
+   "opcode": "F6 /3",
+   "instruction": "NEG eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Two's complement negate EA byte",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 285,
+   "printed_page": "B-77",
+   "section": "NEG-Two's Complement Negation",
+   "opcode": "F7 /3",
+   "instruction": "NEG ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Two's complement negate EA word",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 286,
+   "printed_page": "B-78",
+   "section": "NOP-No OPERATION",
+   "opcode": "90",
+   "instruction": "NOP",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "No.OPERATION",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 287,
+   "printed_page": "B-79",
+   "section": "NOT -One's Complement Negation",
+   "opcode": "F6 /2",
+   "instruction": "NOT eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Reverse each bit of EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 287,
+   "printed_page": "B-79",
+   "section": "NOT -One's Complement Negation",
+   "opcode": "F7 /2",
+   "instruction": "NOT ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Reverse each bit of EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 288,
+   "printed_page": "B-80",
+   "section": "OR-Logical Inclusive OR",
+   "opcode": "08 /r",
+   "instruction": "OR eb,rb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Logical-OR byte register into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 288,
+   "printed_page": "B-80",
+   "section": "OR-Logical Inclusive OR",
+   "opcode": "09 /r",
+   "instruction": "OR ew,rw",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Logical-OR word register into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 288,
+   "printed_page": "B-80",
+   "section": "OR-Logical Inclusive OR",
+   "opcode": "0A /r",
+   "instruction": "OR rb,eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Logical-OR EA byte into byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 288,
+   "printed_page": "B-80",
+   "section": "OR-Logical Inclusive OR",
+   "opcode": "0B /r",
+   "instruction": "OR rw,ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Logical-OR EA word into word register",
+   "review": [
+    "image-fix:opcode:08 /r->0B /r"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 288,
+   "printed_page": "B-80",
+   "section": "OR-Logical Inclusive OR",
+   "opcode": "0C db",
+   "instruction": "OR AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Logical-OR immediate byte into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 288,
+   "printed_page": "B-80",
+   "section": "OR-Logical Inclusive OR",
+   "opcode": "0D dw",
+   "instruction": "OR AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Logical-OR immediate word into AX",
+   "review": [
+    "image-fix:opcode:00 dw->0D dw"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 288,
+   "printed_page": "B-80",
+   "section": "OR-Logical Inclusive OR",
+   "opcode": "80 /1 db",
+   "instruction": "OR eb,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Logical-OR immediate byte into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 288,
+   "printed_page": "B-80",
+   "section": "OR-Logical Inclusive OR",
+   "opcode": "81 /1 dw",
+   "instruction": "OR ew,dw",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Logical-OR immediate word into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 289,
+   "printed_page": "B-81",
+   "section": "OUT-Output to Port",
+   "opcode": "E6 db",
+   "instruction": "OUT db,AL",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Output byte AL to immediate port number db",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 289,
+   "printed_page": "B-81",
+   "section": "OUT-Output to Port",
+   "opcode": "E7 db",
+   "instruction": "OUT db,AX",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Output word AX to Immediate port number db",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 289,
+   "printed_page": "B-81",
+   "section": "OUT-Output to Port",
+   "opcode": "EE",
+   "instruction": "OUT DX,AL",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Output byte AL to port number OX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 289,
+   "printed_page": "B-81",
+   "section": "OUT-Output to Port",
+   "opcode": "EF",
+   "instruction": "OUT DX,AX",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Output word AX to port number OX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 290,
+   "printed_page": "B-82",
+   "section": "OUTS/OUTSB/OUTSW-Output String to Port",
+   "opcode": "6E",
+   "instruction": "OUTS DX,eb",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Output byte [SI] to port number OX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 290,
+   "printed_page": "B-82",
+   "section": "OUTS/OUTSB/OUTSW-Output String to Port",
+   "opcode": "6F",
+   "instruction": "OUTS DX,ew",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Output word [SI] to port number OX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 290,
+   "printed_page": "B-82",
+   "section": "OUTS/OUTSB/OUTSW-Output String to Port",
+   "opcode": "6E",
+   "instruction": "OUTSB",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Output byte OS:[SI] to port number OX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 290,
+   "printed_page": "B-82",
+   "section": "OUTS/OUTSB/OUTSW-Output String to Port",
+   "opcode": "6F",
+   "instruction": "OUTSW",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Output word OS:[SI] to port number OX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 291,
+   "printed_page": "B-83",
+   "section": "POP-Pop a Word from the Stack",
+   "opcode": "1F",
+   "instruction": "POP DS",
+   "clocks_raw": "5,pm=20",
+   "clocks": {
+    "base": "5",
+    "pm": "20"
+   },
+   "case": "Pop top of stack into OS",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 291,
+   "printed_page": "B-83",
+   "section": "POP-Pop a Word from the Stack",
+   "opcode": "07",
+   "instruction": "POP ES",
+   "clocks_raw": "5,pm=20",
+   "clocks": {
+    "base": "5",
+    "pm": "20"
+   },
+   "case": "Pop top of stack into ES",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 291,
+   "printed_page": "B-83",
+   "section": "POP-Pop a Word from the Stack",
+   "opcode": "17",
+   "instruction": "POP SS",
+   "clocks_raw": "5,pm=20",
+   "clocks": {
+    "base": "5",
+    "pm": "20"
+   },
+   "case": "Pop top of stack into SS",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 291,
+   "printed_page": "B-83",
+   "section": "POP-Pop a Word from the Stack",
+   "opcode": "8F /0",
+   "instruction": "POP mw",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Pop top of stack into memory word",
+   "review": [
+    "image-fix:opcode:SF /0->8F /0"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 291,
+   "printed_page": "B-83",
+   "section": "POP-Pop a Word from the Stack",
+   "opcode": "58+rw",
+   "instruction": "POP rw",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Pop top of stack into word register",
+   "review": [
+    "image-fix:opcode:5S+rw->58+rw"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 293,
+   "printed_page": "B-85",
+   "section": "POPA-Pop All General Registers",
+   "opcode": "61",
+   "instruction": "POPA",
+   "clocks_raw": "19",
+   "clocks": {
+    "base": "19"
+   },
+   "case": "Pop in order: DI,SI,BP,SP,BX,DX,CX,AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 294,
+   "printed_page": "B-86",
+   "section": "POPF-Pop from Stack into the Flags Register",
+   "opcode": "9D",
+   "instruction": "POPF",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Pop top of stack into flags register",
+   "review": [
+    "image-fix:opcode:90->9D"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 295,
+   "printed_page": "B-87",
+   "section": "PUSH-Push a Word onto the Stack",
+   "opcode": "06",
+   "instruction": "PUSH ES",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Push ES",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 295,
+   "printed_page": "B-87",
+   "section": "PUSH-Push a Word onto the Stack",
+   "opcode": "0E",
+   "instruction": "PUSH CS",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Push CS",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 295,
+   "printed_page": "B-87",
+   "section": "PUSH-Push a Word onto the Stack",
+   "opcode": "16",
+   "instruction": "PUSH SS",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Push SS",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 295,
+   "printed_page": "B-87",
+   "section": "PUSH-Push a Word onto the Stack",
+   "opcode": "1E",
+   "instruction": "PUSH DS",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Push OS",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 295,
+   "printed_page": "B-87",
+   "section": "PUSH-Push a Word onto the Stack",
+   "opcode": "50+rw",
+   "instruction": "PUSH rw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Push word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 295,
+   "printed_page": "B-87",
+   "section": "PUSH-Push a Word onto the Stack",
+   "opcode": "FF /6",
+   "instruction": "PUSH mw",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Push memory word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 295,
+   "printed_page": "B-87",
+   "section": "PUSH-Push a Word onto the Stack",
+   "opcode": "68 dw",
+   "instruction": "PUSH dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Push immediate word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 295,
+   "printed_page": "B-87",
+   "section": "PUSH-Push a Word onto the Stack",
+   "opcode": "6A db",
+   "instruction": "PUSH db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Push immediate sign-extended byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 296,
+   "printed_page": "B-88",
+   "section": "PUSHA'- Push All General Registers",
+   "opcode": "60",
+   "instruction": "PUSHA",
+   "clocks_raw": "17",
+   "clocks": {
+    "base": "17"
+   },
+   "case": "Push in order: AX,CX,DX,8X,originai SP,8P,SI,DI",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 297,
+   "printed_page": "B-89",
+   "section": "PUSHF -             Push Flags Register onto the Stack",
+   "opcode": "9C",
+   "instruction": "PUSHF",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Push flag~ register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D0 /2",
+   "instruction": "RCL eb,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Rotate 9-bits (CF, EA byte) left once",
+   "review": [
+    "image-fix:opcode:D0 /2->D0 /2"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D2 /2",
+   "instruction": "RCL eb,CL*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate.9-bits (CF, EA byte) left CL times",
+   "review": [
+    "image-fix:opcode:02 /2->D2 /2"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "C0 /2 db",
+   "instruction": "RCL eb,db*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 9-bits (CF, EA byte) left db times",
+   "review": [
+    "image-fix:opcode:C0 /2 db->C0 /2 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D1 /2",
+   "instruction": "RCL ew,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Rotate 17-bits (CF, EA word) left once",
+   "review": [
+    "image-fix:opcode:D1 /2->D1 /2"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D3 /2",
+   "instruction": "RCL ew,CL*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 17-bits (CF, EA word) left CL times",
+   "review": [
+    "image-fix:opcode:03 /2->D3 /2"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "C1 /2 db",
+   "instruction": "RCL ew,db*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 17-bits (CF, EA word) left db times",
+   "review": [
+    "image-fix:opcode:C1 /2 db->C1 /2 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D0 /3",
+   "instruction": "RCR eb,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Rotate 9-bits (CF, EA byte) right once",
+   "review": [
+    "image-fix:opcode:D0 /3->D0 /3"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D2 /3",
+   "instruction": "RCR eb,CL*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 9-bits (CF, EA byte) right CL times",
+   "review": [
+    "image-fix:opcode:02 /3->D2 /3"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "C0 /3 db",
+   "instruction": "RCR eb,db*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 9-bits (CF, EA byte) right db times",
+   "review": [
+    "image-fix:opcode:C0 /3 db->C0 /3 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D1 /3",
+   "instruction": "RCR ew,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Rotate 17-bits (CF, EA word) right once",
+   "review": [
+    "image-fix:opcode:01 /3->D1 /3"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D3 /3",
+   "instruction": "RCR ew,CL*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 17-bits (CF, EA word) right CL times",
+   "review": [
+    "image-fix:opcode:03 /3->D3 /3"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "C1 /3 db",
+   "instruction": "RCR ew,db*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 17-bits (CF, EA word) right db times",
+   "review": [
+    "image-fix:opcode:C1 /3 db->C1 /3 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D0 /0",
+   "instruction": "ROL eb,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Rotate 8-bit EA byte left once",
+   "review": [
+    "image-fix:opcode:D0 /0->D0 /0"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D2 /0",
+   "instruction": "ROL eb,CL*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 8-bit EA byte left CL times",
+   "review": [
+    "image-fix:opcode:02 /0->D2 /0"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "C0 /0 db",
+   "instruction": "ROL eb,db*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 8-bit EA byte left db times",
+   "review": [
+    "image-fix:opcode:C0 /0 db->C0 /0 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D1 /0",
+   "instruction": "ROL ew,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Rotate 16-bit EA word left once",
+   "review": [
+    "image-fix:opcode:01 /0->D1 /0"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D3 /0",
+   "instruction": "ROL ew,CL*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 16-bit EA word left CL times",
+   "review": [
+    "image-fix:opcode:03 /0->D3 /0"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "C1 /0 db",
+   "instruction": "ROL ew,db*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 16-bit EA word left db times",
+   "review": [
+    "image-fix:opcode:C1 /0 db->C1 /0 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D0 /1",
+   "instruction": "ROR eb,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Rotate 8-bit EA byte right once",
+   "review": [
+    "image-fix:opcode:D0 /1->D0 /1"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D2 /1",
+   "instruction": "ROR eb,CL*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 8-bit EA byte right CL times",
+   "review": [
+    "image-fix:opcode:02 /1->D2 /1"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "C0 /1 db",
+   "instruction": "ROR eb,db*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 8-bit EA byte right db times",
+   "review": [
+    "image-fix:opcode:C0 /1 db->C0 /1 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D1 /1",
+   "instruction": "ROR ew,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Rotate 16-bit EA word right once",
+   "review": [
+    "image-fix:opcode:01 /1->D1 /1"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "D3 /1",
+   "instruction": "ROR ew,CL*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 16-bit EA word right CL times",
+   "review": [
+    "image-fix:opcode:03 /1->D3 /1"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 298,
+   "printed_page": "B-90",
+   "section": "RCL/RCR/ROL/ROR-Rotate Instructions",
+   "opcode": "C1 /1 db",
+   "instruction": "ROR ew,db*",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Rotate 16-bit EA word right db times",
+   "review": [
+    "image-fix:opcode:C1 /1 db->C1 /1 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each rotate made.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 6C",
+   "instruction": "REP INS eb,DX",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 6D",
+   "instruction": "REP INS ew,DX",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 6C",
+   "instruction": "REP INSB",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 6D",
+   "instruction": "REP INSW",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 A4",
+   "instruction": "REP MOVS mb,mb",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 A5",
+   "instruction": "REP MOVS mw,mw",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 A4",
+   "instruction": "REP MOVSB",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 A5",
+   "instruction": "REP MOVSW",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 6E",
+   "instruction": "REP OUTS DX,eb",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 6F",
+   "instruction": "REP OUTS DX,ew",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 6E",
+   "instruction": "REP OUTSB",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 6F",
+   "instruction": "REP OUTSW",
+   "clocks_raw": "5+4*CX",
+   "clocks": {
+    "base": "5+4*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 AA",
+   "instruction": "REP STOS mb",
+   "clocks_raw": "4+3*CX",
+   "clocks": {
+    "base": "4+3*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 AB",
+   "instruction": "REP STOS mw",
+   "clocks_raw": "4+3*CX",
+   "clocks": {
+    "base": "4+3*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 AA",
+   "instruction": "REP STOSB",
+   "clocks_raw": "4+3*CX",
+   "clocks": {
+    "base": "4+3*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 AB",
+   "instruction": "REP STOSW",
+   "clocks_raw": "4+3*CX",
+   "clocks": {
+    "base": "4+3*CX"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 A6",
+   "instruction": "REPE CMPS mb,mb",
+   "clocks_raw": "5+9*N",
+   "clocks": {
+    "base": "5+9*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 A7",
+   "instruction": "REPE CMPS mw,mw",
+   "clocks_raw": "5+9*N",
+   "clocks": {
+    "base": "5+9*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 A6",
+   "instruction": "REPE CMPSB",
+   "clocks_raw": "5+9*N",
+   "clocks": {
+    "base": "5+9*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 A7",
+   "instruction": "REPE CMPSW",
+   "clocks_raw": "5+9*N",
+   "clocks": {
+    "base": "5+9*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 AE",
+   "instruction": "REPE SCAS mb",
+   "clocks_raw": "5+8*N",
+   "clocks": {
+    "base": "5+8*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 AF",
+   "instruction": "REPE SCAS mw",
+   "clocks_raw": "5+8*N",
+   "clocks": {
+    "base": "5+8*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 AE",
+   "instruction": "REPE SCASB",
+   "clocks_raw": "5+8*N",
+   "clocks": {
+    "base": "5+8*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F3 AF",
+   "instruction": "REPE SCASW",
+   "clocks_raw": "5+8*N",
+   "clocks": {
+    "base": "5+8*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F2 A6",
+   "instruction": "REPNE CMPS mb,mb",
+   "clocks_raw": "5+9*N",
+   "clocks": {
+    "base": "5+9*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F2 A7",
+   "instruction": "REPNE CMPS mw,mw",
+   "clocks_raw": "5+9*N",
+   "clocks": {
+    "base": "5+9*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F2 A6",
+   "instruction": "REPNE CMPSB",
+   "clocks_raw": "5+9*N",
+   "clocks": {
+    "base": "5+9*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F2 A7",
+   "instruction": "REPNE CMPSW",
+   "clocks_raw": "5+9*N",
+   "clocks": {
+    "base": "5+9*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F2 AE",
+   "instruction": "REPNE SCAS mb",
+   "clocks_raw": "5+8*N",
+   "clocks": {
+    "base": "5+8*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F2 AF",
+   "instruction": "REPNE SCAS mw",
+   "clocks_raw": "5+8*N",
+   "clocks": {
+    "base": "5+8*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F2 AE",
+   "instruction": "REPNE SCASB",
+   "clocks_raw": "5+8*N",
+   "clocks": {
+    "base": "5+8*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 300,
+   "printed_page": "B-92",
+   "section": "REP/REPE/REPNE-Repeat Following String Operation",
+   "opcode": "F2 AF",
+   "instruction": "REPNE SCASW",
+   "clocks_raw": "5+8*N",
+   "clocks": {
+    "base": "5+8*N"
+   },
+   "case": "",
+   "review": [
+    "transcribed-from-image"
+   ],
+   "page_note": "N denotes the number of iterations actually executed.",
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 302,
+   "printed_page": "B-94",
+   "section": "RET-Return from Procedure",
+   "opcode": "CB",
+   "instruction": "RET",
+   "clocks_raw": "15,pm=25",
+   "clocks": {
+    "base": "15",
+    "pm": "25"
+   },
+   "case": "Return to far caller, same privilege",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add 1 clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 302,
+   "printed_page": "B-94",
+   "section": "RET-Return from Procedure",
+   "opcode": "CB",
+   "instruction": "RET",
+   "clocks_raw": "55",
+   "clocks": {
+    "base": "55"
+   },
+   "case": "Return, lesser privilege, switch stacks",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add 1 clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 302,
+   "printed_page": "B-94",
+   "section": "RET-Return from Procedure",
+   "opcode": "C3",
+   "instruction": "RET",
+   "clocks_raw": "11",
+   "clocks": {
+    "base": "11"
+   },
+   "case": "Return to near caller, same privilege",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add 1 clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 302,
+   "printed_page": "B-94",
+   "section": "RET-Return from Procedure",
+   "opcode": "CA dw",
+   "instruction": "RET dw",
+   "clocks_raw": "15,pm=25",
+   "clocks": {
+    "base": "15",
+    "pm": "25"
+   },
+   "case": "RET (far), same privilege, pop dw bytes",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add 1 clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 302,
+   "printed_page": "B-94",
+   "section": "RET-Return from Procedure",
+   "opcode": "CA dw",
+   "instruction": "RET dw",
+   "clocks_raw": "55",
+   "clocks": {
+    "base": "55"
+   },
+   "case": "RET (far), lesser privilege, pop dw bytes",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add 1 clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 302,
+   "printed_page": "B-94",
+   "section": "RET-Return from Procedure",
+   "opcode": "C2 dw",
+   "instruction": "RET dw",
+   "clocks_raw": "11",
+   "clocks": {
+    "base": "11"
+   },
+   "case": "RET (near), same privilege, pop dw bytes pushed before Call",
+   "review": [],
+   "status": "checked",
+   "page_note": "Footnote: add 1 clock for each byte in the next instruction executed.",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 304,
+   "printed_page": "B-96",
+   "section": "SAHF-Store AH into Flags",
+   "opcode": "9E",
+   "instruction": "SAHF",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Store AH into flags SF ZF xx AF xx PF xx CF",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D0 /4",
+   "instruction": "SAL eb,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Multiply EA byte by 2, once",
+   "review": [
+    "image-fix:opcode:00 /4->D0 /4"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D2 /4",
+   "instruction": "SAL eb,CL",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Multiply EA byte by 2, CL times",
+   "review": [
+    "image-fix:opcode:02 /4->D2 /4"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "C0 /4 db",
+   "instruction": "SAL eb,db",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Multiply EA byte by 2, db times",
+   "review": [
+    "image-fix:opcode:C0 /4 db->C0 /4 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D1 /4",
+   "instruction": "SAL ew,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Multiply EA word by 2, once",
+   "review": [
+    "image-fix:opcode:01 /4->D1 /4"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D3 /4",
+   "instruction": "SAL ew,CL",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Multiply EA word by 2, CL times",
+   "review": [
+    "image-fix:opcode:03 /4->D3 /4"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "C1 /4 db",
+   "instruction": "SAL ew,db",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Multiply EA word by 2, db times",
+   "review": [
+    "image-fix:opcode:C1 /4 db->C1 /4 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D0 /7",
+   "instruction": "SAR eb,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Signed divide EA byte by 2, once",
+   "review": [
+    "image-fix:opcode:00 /7->D0 /7"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D2 /7",
+   "instruction": "SAR eb,CL",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Signed divide EA byte by 2, CL times",
+   "review": [
+    "image-fix:opcode:02 /7->D2 /7"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "C0 /7 db",
+   "instruction": "SAR eb,db",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Signed divide EA byte by 2, db times",
+   "review": [
+    "image-fix:opcode:C0 /7 db->C0 /7 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D1 /7",
+   "instruction": "SAR ew,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Signed divide EA word by 2, once",
+   "review": [
+    "image-fix:opcode:01 /7->D1 /7"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D3 /7",
+   "instruction": "SAR ew,CL",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Signed divide EA word by 2, CL times",
+   "review": [
+    "image-fix:opcode:03 /7->D3 /7"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "C1 /7 db",
+   "instruction": "SAR ew,db",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Signed divide EA word by 2, db times",
+   "review": [
+    "image-fix:opcode:C1 /7 db->C1 /7 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D0 /5",
+   "instruction": "SHR eb,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Unsigned divide EA byte by 2, once",
+   "review": [
+    "image-fix:opcode:00 /5->D0 /5"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D2 /5",
+   "instruction": "SHR eb,CL",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Unsigned divide EA byte by 2, CL times",
+   "review": [
+    "image-fix:opcode:02 /5->D2 /5"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "C0 /5 db",
+   "instruction": "SHR eb,db",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Unsigned divide EA byte by 2, db times",
+   "review": [
+    "image-fix:opcode:C0 /5 db->C0 /5 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D1 /5",
+   "instruction": "SHR ew,1",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Unsigned divide EA word by 2, once",
+   "review": [
+    "image-fix:opcode:01 /5->D1 /5"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "D3 /5",
+   "instruction": "SHR ew,CL",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Unsigned divide EA word by 2, CL times",
+   "review": [
+    "image-fix:opcode:03 /5->D3 /5"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 305,
+   "printed_page": "B-97",
+   "section": "SAL/SAR/SHL/SHR-Shift Instructions",
+   "opcode": "C1 /5 db",
+   "instruction": "SHR ew,db",
+   "clocks_raw": "5,mem=8",
+   "clocks": {
+    "base": "5",
+    "mem": "8"
+   },
+   "case": "Unsigned divide EA word by 2, db times",
+   "review": [
+    "image-fix:opcode:C1 /5 db->C1 /5 db"
+   ],
+   "status": "checked",
+   "page_note": "Column header \"Clocks-N*\"; footnote: add 1 clock to the times shown for each shift performed. SHL is listed in the title only (same encoding as SAL).",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "18 /r",
+   "instruction": "SBB eb,rb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Subtract with borrow byte register from EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "19 /r",
+   "instruction": "SBB ew,rw",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Subtract with borrow word register from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "1A /r",
+   "instruction": "SBB rb,eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Subtract with borrow EA byte from byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "1B /r",
+   "instruction": "SBB rw,ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Subtract with borrow EA word from word register",
+   "review": [
+    "image-fix:opcode:1e /r->1B /r"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "1C db",
+   "instruction": "SBB AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Subtract with borrow imm. byte from AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "1D dw",
+   "instruction": "SBB AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Subtract with borrow imm. word from AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "80 /3 db",
+   "instruction": "SBB eb,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Subtract with borrow imm. byte from EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "81 /3 dw",
+   "instruction": "SBB ew,dw",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Subtract with borrow imm. word from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 307,
+   "printed_page": "B-99",
+   "section": "SBB-Integer Subtraction With Borrow",
+   "opcode": "83 /3 db",
+   "instruction": "SBB ew,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Subtract with borrow imm. byte from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 308,
+   "printed_page": "B-100",
+   "section": "SCAS / SCASB / SCASW -Compare String Data",
+   "opcode": "AE",
+   "instruction": "SCAS mb",
+   "clocks_raw": "7",
+   "clocks": {
+    "base": "7"
+   },
+   "case": "Compare bytes AL - ES:[DI]. advance DI",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 308,
+   "printed_page": "B-100",
+   "section": "SCAS / SCASB / SCASW -Compare String Data",
+   "opcode": "AF",
+   "instruction": "SCAS mw",
+   "clocks_raw": "7",
+   "clocks": {
+    "base": "7"
+   },
+   "case": "Compare words AX - ES:[DI]. advance DI",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 308,
+   "printed_page": "B-100",
+   "section": "SCAS / SCASB / SCASW -Compare String Data",
+   "opcode": "AE",
+   "instruction": "SCASB",
+   "clocks_raw": "7",
+   "clocks": {
+    "base": "7"
+   },
+   "case": "Compare bytes AL - ES:[DI]. advance DI",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 308,
+   "printed_page": "B-100",
+   "section": "SCAS / SCASB / SCASW -Compare String Data",
+   "opcode": "AF",
+   "instruction": "SCASW",
+   "clocks_raw": "7",
+   "clocks": {
+    "base": "7"
+   },
+   "case": "Compare words AX - ES:[DI). advance DI",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 309,
+   "printed_page": "B-101",
+   "section": "SGDT/SIDT-Store Global/Interrupt Descriptor Table Register",
+   "opcode": "0F 01 /0",
+   "instruction": "SGDT m",
+   "clocks_raw": "11",
+   "clocks": {
+    "base": "11"
+   },
+   "case": "Store Global Descriptor Table register to m",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 309,
+   "printed_page": "B-101",
+   "section": "SGDT/SIDT-Store Global/Interrupt Descriptor Table Register",
+   "opcode": "0F 01 /1",
+   "instruction": "SIDT m",
+   "clocks_raw": "12",
+   "clocks": {
+    "base": "12"
+   },
+   "case": "Store Interrupt Descriptor Table register to m",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 310,
+   "printed_page": "B-102",
+   "section": "SLDT-Store Local Descriptor Table Register",
+   "opcode": "0F 00 /0",
+   "instruction": "SLDT ew",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Store Local Descriptor Table register to EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 311,
+   "printed_page": "B-103",
+   "section": "SMSW -Store Machine Status Word",
+   "opcode": "0F 01 /4",
+   "instruction": "SMSW ew",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Store Machine Status Word to EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 312,
+   "printed_page": "B-104",
+   "section": "STC-Set Carry Flag",
+   "opcode": "F9",
+   "instruction": "STC",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Set carry flag",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 313,
+   "printed_page": "B-105",
+   "section": "STD-Set Direction Flag",
+   "opcode": "FD",
+   "instruction": "STD",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Set direction flag so SI and DI will decrement",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 314,
+   "printed_page": "B-106",
+   "section": "STI-Set Interrupt Enable Flag",
+   "opcode": "FB",
+   "instruction": "STI",
+   "clocks_raw": "2",
+   "clocks": {
+    "base": "2"
+   },
+   "case": "Set interrupt enable flag, interrupts enabled",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 315,
+   "printed_page": "B-107",
+   "section": "STOS/STOSB/STOSW-Store String Data",
+   "opcode": "AA",
+   "instruction": "STOS mb",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Store AL to byte ES:[Olj, advance 01",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 315,
+   "printed_page": "B-107",
+   "section": "STOS/STOSB/STOSW-Store String Data",
+   "opcode": "AB",
+   "instruction": "STOS mw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Store AX to word ES:[Olj, advance 01",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 315,
+   "printed_page": "B-107",
+   "section": "STOS/STOSB/STOSW-Store String Data",
+   "opcode": "AA",
+   "instruction": "STOSB",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Store AL to byte ES:[Olj, advance 01",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 315,
+   "printed_page": "B-107",
+   "section": "STOS/STOSB/STOSW-Store String Data",
+   "opcode": "AB",
+   "instruction": "STOSW",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Store AX to word ES:[Olj, advance 01",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 316,
+   "printed_page": "B-108",
+   "section": "STR-Store Task Register",
+   "opcode": "0F 00 /1",
+   "instruction": "STR ew",
+   "clocks_raw": "2,mem=3",
+   "clocks": {
+    "base": "2",
+    "mem": "3"
+   },
+   "case": "Store Task Register to EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "28 /r",
+   "instruction": "SUB eb,rb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Subtract byte register from EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "29 /r",
+   "instruction": "SUB ew,rw",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Subtract word register from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "2A /r",
+   "instruction": "SUB rb,eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Subtract EA byte from byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "2B /r",
+   "instruction": "SUB rw,ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Subtract EA word from word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "2C db",
+   "instruction": "SUB AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Subtract immediate byte from AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "2D dw",
+   "instruction": "SUB AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Subtract immediate\" word from AX",
+   "review": [
+    "image-fix:opcode:20 dw->2D dw"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "80 /5 db",
+   "instruction": "SUB eb,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Subtract immediate byte from EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "81 /5 dw",
+   "instruction": "SUB ew,dw",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Subtract immediate word from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 317,
+   "printed_page": "B-109",
+   "section": "SUB-Integer Subtraction",
+   "opcode": "83 /5 db",
+   "instruction": "SUB ew,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Subtract immediate byte from EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 318,
+   "printed_page": "B-110",
+   "section": "TEST -Logical Compare",
+   "opcode": "84 /r",
+   "instruction": "TEST eb,rb",
+   "clocks_raw": "2,mem=6",
+   "clocks": {
+    "base": "2",
+    "mem": "6"
+   },
+   "case": "AND byte register into EA byte for flags only",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 318,
+   "printed_page": "B-110",
+   "section": "TEST -Logical Compare",
+   "opcode": "84 /r",
+   "instruction": "TEST rb,eb",
+   "clocks_raw": "2,mem=6",
+   "clocks": {
+    "base": "2",
+    "mem": "6"
+   },
+   "case": "AND EA byte into byte register for flags only",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 318,
+   "printed_page": "B-110",
+   "section": "TEST -Logical Compare",
+   "opcode": "85 /r",
+   "instruction": "TEST ew,rw",
+   "clocks_raw": "2,mem=6",
+   "clocks": {
+    "base": "2",
+    "mem": "6"
+   },
+   "case": "AND word register into EA word for flags only",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 318,
+   "printed_page": "B-110",
+   "section": "TEST -Logical Compare",
+   "opcode": "85 /r",
+   "instruction": "TEST rw,ew",
+   "clocks_raw": "2,mem=6",
+   "clocks": {
+    "base": "2",
+    "mem": "6"
+   },
+   "case": "AND EA word into word register for flags only",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 318,
+   "printed_page": "B-110",
+   "section": "TEST -Logical Compare",
+   "opcode": "A8 db",
+   "instruction": "TEST AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "AND immediate byte into AL for flags only",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 318,
+   "printed_page": "B-110",
+   "section": "TEST -Logical Compare",
+   "opcode": "A9 dw",
+   "instruction": "TEST AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "AND immediate word into AX for flags only",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 318,
+   "printed_page": "B-110",
+   "section": "TEST -Logical Compare",
+   "opcode": "F6 /0 db",
+   "instruction": "TEST eb,db",
+   "clocks_raw": "3,mem=6",
+   "clocks": {
+    "base": "3",
+    "mem": "6"
+   },
+   "case": "AND immediate byte into EA byte for flags only",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 318,
+   "printed_page": "B-110",
+   "section": "TEST -Logical Compare",
+   "opcode": "F7 /0 dw",
+   "instruction": "TEST ew,dw",
+   "clocks_raw": "3,mem=6",
+   "clocks": {
+    "base": "3",
+    "mem": "6"
+   },
+   "case": "AND immediate word into EA word for flags only",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 319,
+   "printed_page": "B-111",
+   "section": "VERR,VERW-Verifya Segment for Reading or Writing",
+   "opcode": "0F 00 /4",
+   "instruction": "VERR ew",
+   "clocks_raw": "14,mem=16",
+   "clocks": {
+    "base": "14",
+    "mem": "16"
+   },
+   "case": "Set ZF=1 if seg. can be read, selector ew",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 319,
+   "printed_page": "B-111",
+   "section": "VERR,VERW-Verifya Segment for Reading or Writing",
+   "opcode": "0F 00 /5",
+   "instruction": "VERW ew",
+   "clocks_raw": "14,mem=16",
+   "clocks": {
+    "base": "14",
+    "mem": "16"
+   },
+   "case": "Set ZF=1 if seg. can be written, selector ew",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 321,
+   "printed_page": "B-113",
+   "section": "WAIT -Wait Until BUSY Pin Is Inactive (HIGH)",
+   "opcode": "9B",
+   "instruction": "WAIT",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Wait until BUSY pin is inactive (HIGH)",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 322,
+   "printed_page": "B-114",
+   "section": "XCHG-Exchange Memory/Register with Register",
+   "opcode": "86 /r",
+   "instruction": "XCHG eb,rb",
+   "clocks_raw": "3,mem=5",
+   "clocks": {
+    "base": "3",
+    "mem": "5"
+   },
+   "case": "Exchange byte register with EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 322,
+   "printed_page": "B-114",
+   "section": "XCHG-Exchange Memory/Register with Register",
+   "opcode": "86 /r",
+   "instruction": "XCHG rb,eb",
+   "clocks_raw": "3,mem=5",
+   "clocks": {
+    "base": "3",
+    "mem": "5"
+   },
+   "case": "Exchange EA byte with byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 322,
+   "printed_page": "B-114",
+   "section": "XCHG-Exchange Memory/Register with Register",
+   "opcode": "87 /r",
+   "instruction": "XCHG ew,rw",
+   "clocks_raw": "3,mem=5",
+   "clocks": {
+    "base": "3",
+    "mem": "5"
+   },
+   "case": "Exchange word register with EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 322,
+   "printed_page": "B-114",
+   "section": "XCHG-Exchange Memory/Register with Register",
+   "opcode": "87 /r",
+   "instruction": "XCHG rw,ew",
+   "clocks_raw": "3,mem=5",
+   "clocks": {
+    "base": "3",
+    "mem": "5"
+   },
+   "case": "Exchange EA word with word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 322,
+   "printed_page": "B-114",
+   "section": "XCHG-Exchange Memory/Register with Register",
+   "opcode": "90+rw",
+   "instruction": "XCHG AX,rw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Exchange word register with AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 322,
+   "printed_page": "B-114",
+   "section": "XCHG-Exchange Memory/Register with Register",
+   "opcode": "90+rw",
+   "instruction": "XCHG rw,AX",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Exchange with word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 323,
+   "printed_page": "B-115",
+   "section": "XLAT -Table Look-up Translation",
+   "opcode": "D7",
+   "instruction": "XLAT mb",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Set AL to memory byte DS:[BX + unsigned AL]",
+   "review": [
+    "image-fix:opcode:07->D7"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 323,
+   "printed_page": "B-115",
+   "section": "XLAT -Table Look-up Translation",
+   "opcode": "D7",
+   "instruction": "XLATB",
+   "clocks_raw": "5",
+   "clocks": {
+    "base": "5"
+   },
+   "case": "Set AL to memory byte DS:[BX + unsigned AL]",
+   "review": [
+    "image-fix:opcode:07->D7"
+   ],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 324,
+   "printed_page": "B-116",
+   "section": "XOR -         Logical Exclusive OR",
+   "opcode": "30 /r",
+   "instruction": "XOR eb,rb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Exclusive-OR byte register into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 324,
+   "printed_page": "B-116",
+   "section": "XOR -         Logical Exclusive OR",
+   "opcode": "31 /r",
+   "instruction": "XOR ew,rw",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Exclusive-OR word register into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 324,
+   "printed_page": "B-116",
+   "section": "XOR -         Logical Exclusive OR",
+   "opcode": "32 /r",
+   "instruction": "XOR rb,eb",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Exclusive-OR EA byte into byte register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 324,
+   "printed_page": "B-116",
+   "section": "XOR -         Logical Exclusive OR",
+   "opcode": "33 /r",
+   "instruction": "XOR rw,ew",
+   "clocks_raw": "2,mem=7",
+   "clocks": {
+    "base": "2",
+    "mem": "7"
+   },
+   "case": "Exclusive-OR EA word into word register",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 324,
+   "printed_page": "B-116",
+   "section": "XOR -         Logical Exclusive OR",
+   "opcode": "34 db",
+   "instruction": "XOR AL,db",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Exclusive-OR immediate byte into AL",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 324,
+   "printed_page": "B-116",
+   "section": "XOR -         Logical Exclusive OR",
+   "opcode": "35 dw",
+   "instruction": "XOR AX,dw",
+   "clocks_raw": "3",
+   "clocks": {
+    "base": "3"
+   },
+   "case": "Exclusive-OR immediate word into AX",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 324,
+   "printed_page": "B-116",
+   "section": "XOR -         Logical Exclusive OR",
+   "opcode": "80 /6 db",
+   "instruction": "XOR eb,db",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Exclusive-OR immediate byte into EA byte",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  },
+  {
+   "pdf_page": 324,
+   "printed_page": "B-116",
+   "section": "XOR -         Logical Exclusive OR",
+   "opcode": "81 /6 dw",
+   "instruction": "XOR ew,dw",
+   "clocks_raw": "3,mem=7",
+   "clocks": {
+    "base": "3",
+    "mem": "7"
+   },
+   "case": "Exclusive-OR immediate word into EA word",
+   "review": [],
+   "status": "checked",
+   "checked": "2026-12-02"
+  }
+ ]
+}

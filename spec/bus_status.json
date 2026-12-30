@@ -1,0 +1,15 @@
+{
+ "schema": "palim286-spec-bus-status-v1",
+ "source": "HWR Table 3-1, 80286 Bus Cycle Status Decoding, page 3-5 (PDF 55); HALT/SHUTDOWN: HWR 3-23 (PDF 73)",
+ "signals": ["COD_INTA", "M_IO", "S1", "S0"],
+ "note": "Levels as printed: 0 = low, 1 = high. S1/S0 are active low; S1 = S0 = 1 means no bus cycle (Ti, or Tc after status is removed). Rows not listed are not issued by the 80286.",
+ "cycles": [
+  {"kind": "inta",            "COD_INTA": 0, "M_IO": 0, "S1": 0, "S0": 0},
+  {"kind": "halt_shutdown",   "COD_INTA": 0, "M_IO": 1, "S1": 0, "S0": 0, "a1": "1 = halt, 0 = shutdown"},
+  {"kind": "mem_data_read",   "COD_INTA": 0, "M_IO": 1, "S1": 0, "S0": 1},
+  {"kind": "io_read",         "COD_INTA": 1, "M_IO": 0, "S1": 0, "S0": 1},
+  {"kind": "mem_code_read",   "COD_INTA": 1, "M_IO": 1, "S1": 0, "S0": 1},
+  {"kind": "mem_data_write",  "COD_INTA": 0, "M_IO": 1, "S1": 1, "S0": 0},
+  {"kind": "io_write",        "COD_INTA": 1, "M_IO": 0, "S1": 1, "S0": 0}
+ ]
+}
